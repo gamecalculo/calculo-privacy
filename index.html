@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy / Gizlilik Politikası - Calculo</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #0A0A0F;
+    color: #E0E0E8;
+    line-height: 1.7;
+    padding: 0;
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(77, 208, 225, 0.1);
+    border: 1px solid rgba(77, 208, 225, 0.3);
+    color: #4DD0E1;
+    border-radius: 6px;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .lang-toggle {
+    display: flex;
+    gap: 6px;
+  }
+  .lang-btn {
+    background: #15151D;
+    border: 1px solid #2A2A35;
+    color: #888;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .lang-btn.active {
+    background: rgba(77, 208, 225, 0.1);
+    border-color: #4DD0E1;
+    color: #4DD0E1;
+  }
+  h1 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #4DD0E1;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+  }
+  .subtitle {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-top: 36px;
+    margin-bottom: 12px;
+    border-left: 3px solid #4DD0E1;
+    padding-left: 12px;
+  }
+  p {
+    font-size: 15px;
+    color: #C5C5D0;
+    margin-bottom: 12px;
+  }
+  ul {
+    margin: 12px 0 12px 20px;
+    color: #C5C5D0;
+    font-size: 15px;
+  }
+  li {
+    margin-bottom: 8px;
+  }
+  strong {
+    color: #FFD54F;
+    font-weight: 600;
+  }
+  a {
+    color: #4DD0E1;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border: 1px solid #2A2A35;
+  }
+  th {
+    background: #15151D;
+    color: #4DD0E1;
+    font-weight: 600;
+  }
+  td {
+    background: #0F0F16;
+    color: #C5C5D0;
+  }
+  .footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid #2A2A35;
+    color: #666;
+    font-size: 13px;
+  }
+  [data-lang] { display: none; }
+  body.lang-en [data-lang="en"] { display: block; }
+  body.lang-tr [data-lang="tr"] { display: block; }
+</style>
+</head>
+<body class="lang-en">
+<div class="container">
+
+  <div class="top-bar">
+    <div class="badge">CALCULO</div>
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+      <button class="lang-btn" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+    </div>
+  </div>
+
+  <!-- ========================= ENGLISH ========================= -->
+  <div data-lang="en">
+
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Last updated: June 14, 2026</p>
+
+    <p>
+      This privacy policy explains what data <strong>Calculo</strong> collects
+      from users, how that data is used, and what rights users have. By downloading and
+      playing the Game, you agree to this policy.
+    </p>
+
+    <h2>1. Data We Collect</h2>
+    <p>Calculo is designed to collect as little data as possible. The table below summarizes what data is collected, why, and where it is stored.</p>
+
+    <div class="table-wrap">
+      <table>
+        <tr>
+          <th>Data Type</th>
+          <th>Purpose</th>
+          <th>Storage Location</th>
+        </tr>
+        <tr>
+          <td>Player nickname</td>
+          <td>Displayed on the global leaderboard, entered voluntarily by the user</td>
+          <td>Google Firebase / Firestore (cloud)</td>
+        </tr>
+        <tr>
+          <td>Score, play duration, date</td>
+          <td>Global leaderboard ranking</td>
+          <td>Google Firebase / Firestore (cloud)</td>
+        </tr>
+        <tr>
+          <td>Game progress (Relic Gems, meta-upgrades, high scores)</td>
+          <td>Storing your in-game progress</td>
+          <td>On-device (local storage / SharedPreferences)</td>
+        </tr>
+        <tr>
+          <td>Advertising ID</td>
+          <td>Showing rewarded ads</td>
+          <td>Google AdMob (Google LLC)</td>
+        </tr>
+        <tr>
+          <td>Gameplay &amp; usage events (e.g. character class chosen, run length, biome reached, run outcome), app/device info, app instance identifier, approximate location (country/region, from IP)</td>
+          <td>Understanding how the Game is played to improve balance and fix issues (analytics)</td>
+          <td>Google Firebase Analytics (Google LLC)</td>
+        </tr>
+      </table>
+    </div>
+
+    <h2>2. Local (On-Device) Data</h2>
+    <p>
+      Your game progress — total Relic Gems, purchased permanent upgrades, and your local
+      high-score list — is stored only on your device and is not shared with us or any
+      third party. Uninstalling the Game removes this data from your device.
+    </p>
+
+    <h2>3. Global Leaderboard</h2>
+    <p>
+      If you choose to use the global leaderboard feature, the nickname you enter, your
+      score, play duration, and date are stored on Google Firebase Firestore and may be
+      visible to other players. This feature is optional;
+      <strong>please do not use your real name or any personally identifiable information as your nickname.</strong>
+      Leaderboard entries are retained until you request deletion or until we remove them
+      for operational or storage management reasons. We reserve the right to modify, limit,
+      or delete leaderboard data at our discretion, including for storage, moderation, or
+      service continuity purposes. We also reserve the right to discontinue the leaderboard
+      feature at any time without prior notice. We are not liable for any loss of leaderboard data.
+    </p>
+
+    <h2>4. Advertising (Google AdMob)</h2>
+    <p>
+      The Game uses <strong>Google AdMob</strong> to show optional rewarded ads (for example,
+      to refresh the shop or get an extra life). AdMob may collect device identifiers
+      (such as the Advertising ID) for ad personalization and performance measurement.
+      This data collection is governed by Google's own privacy policy:
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+      <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob and Data Usage</a></li>
+    </ul>
+    <p>
+      To reset your Android Advertising ID or opt out of personalized ads, go to
+      <strong>Settings → Google → Ads</strong> on your device.
+    </p>
+    <p>
+      On iOS, the app may ask for permission to track (App Tracking Transparency). If you
+      decline, you will still see ads, but they will be shown in a non-personalized way.
+    </p>
+    <p>
+      If you are located in the European Economic Area (EEA), the United Kingdom, or
+      Switzerland, we ask for your consent before showing personalized ads, using Google's
+      consent management platform (UMP). You can change or withdraw your consent at any time
+      through your device's ad settings. If you do not consent, you will still see
+      non-personalized ads.
+    </p>
+
+    <h2>5. Analytics (Google Firebase Analytics)</h2>
+    <p>
+      The Game uses <strong>Google Firebase Analytics</strong> to understand how players
+      interact with it — for example, which character class is chosen, how long a run lasts,
+      which biome is reached, and how a run ends. This helps us improve game balance and fix
+      problems. Firebase Analytics may collect anonymous gameplay events (no real name, email
+      or contact information), a randomly generated app instance identifier and — where
+      available — the device Advertising ID, basic device and app information (device model,
+      operating system, app version, language), and approximate location (country/region only,
+      derived from your IP address). This data is pseudonymous and is not used to identify you
+      personally. Google retains this analytics data for a limited period (by default up to
+      14 months) before it is automatically deleted. You can limit this collection by resetting
+      or deleting your Advertising ID and opting out of personalized ads in your device settings.
+    </p>
+
+    <h2>6. Third-Party Services</h2>
+    <p>The Game uses the following third-party services:</p>
+    <ul>
+      <li><strong>Google Firebase / Firestore</strong> — storing global leaderboard data</li>
+      <li><strong>Google Firebase Analytics</strong> — anonymous gameplay/usage analytics</li>
+      <li><strong>Google AdMob</strong> — showing rewarded ads</li>
+    </ul>
+    <p>
+      These services have their own privacy policies, and the processing of data through
+      them is the responsibility of those service providers.
+    </p>
+    <p>We do not sell your personal data to any third party.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      Calculo does not knowingly collect personal data from children under 13. The Game is
+      a general-audience fantasy roguelike card game and does not contain realistic violence,
+      gambling, or adult content. If we become aware that a child under 13 has submitted
+      personal information, we reserve the right to delete that data immediately.
+    </p>
+
+    <h2>8. Deleting Your Data</h2>
+    <p>
+      To remove local data from your device, simply uninstall the Game. To request
+      removal of an entry you submitted to the global leaderboard, please contact us
+      using the email address below.
+    </p>
+
+    <h2>9. Your Rights (EEA / UK / Türkiye)</h2>
+    <p>
+      If you are located in the European Economic Area (EEA) or the United Kingdom, you have
+      the right to access, correct, or delete the personal data we hold about you, to object
+      to or restrict its processing, and to data portability. Because the Game does not require
+      an account and the analytics data we collect is pseudonymous, we may not always be able
+      to link it to a specific individual. To exercise your rights, contact us at the email
+      below. You also have the right to lodge a complaint with your local data protection authority.
+    </p>
+    <p>
+      <strong>Türkiye (KVKK):</strong> If you are located in Türkiye, under Law No. 6698 on
+      the Protection of Personal Data (KVKK) you have the right to learn whether your personal
+      data is processed, to request information about and access to it, to request its
+      correction or deletion, to object to processing, and to request that any third parties
+      to whom the data has been transferred be notified of these actions. To exercise these
+      rights, contact us at the email below.
+    </p>
+    <p>
+      If you live in another region (for example, California or other jurisdictions with
+      similar data protection laws), you may have comparable rights regarding your personal
+      data. We do not sell or share your personal information for cross-context behavioral
+      advertising as defined by such laws. You can contact us at the email below to exercise
+      any rights available to you.
+    </p>
+
+    <h2>10. Data Security</h2>
+    <p>
+      All data transmitted between the app and our servers (Firebase Firestore, Firebase
+      Analytics, Google AdMob) is encrypted in transit using HTTPS/TLS. Local on-device data
+      is stored using Android's standard SharedPreferences mechanism. While we take reasonable
+      measures to protect your data, no method of transmission over the internet is 100% secure.
+      We cannot guarantee absolute security and are not liable for breaches that occur beyond
+      our reasonable control.
+    </p>
+
+    <h2>11. Changes to This Policy</h2>
+    <p>
+      This privacy policy may be updated from time to time. Any significant changes will
+      be posted on this page. We recommend checking this page periodically for the latest
+      version.
+    </p>
+
+    <h2>12. Contact</h2>
+    <p>
+      If you have any questions about this privacy policy or your data, you can reach us at:
+      <br><br>
+      <strong>Email:</strong> gamecalculo@gmail.com
+    </p>
+
+    <div class="footer">
+      © 2026 Calculo. All rights reserved.
+    </div>
+
+  </div>
+
+  <!-- ========================= TÜRKÇE ========================= -->
+  <div data-lang="tr">
+
+    <h1>Gizlilik Politikası</h1>
+    <p class="subtitle">Son güncelleme: 14 Haziran 2026</p>
+
+    <p>
+      Bu gizlilik politikası, <strong>Calculo</strong> adlı mobil oyunun
+      kullanıcılardan hangi verileri topladığını, bu verilerin nasıl kullanıldığını ve
+      kullanıcıların hakları hakkında bilgi vermek amacıyla hazırlanmıştır. Oyunu indirip
+      oynayarak bu politikayı kabul etmiş sayılırsınız.
+    </p>
+
+    <h2>1. Topladığımız Veriler</h2>
+    <p>Calculo, mümkün olduğunca az veri toplama ilkesiyle tasarlanmıştır. Aşağıdaki tabloda hangi verilerin, hangi amaçla ve nerede saklandığı özetlenmiştir.</p>
+
+    <div class="table-wrap">
+      <table>
+        <tr>
+          <th>Veri Türü</th>
+          <th>Toplanma Amacı</th>
+          <th>Saklama Konumu</th>
+        </tr>
+        <tr>
+          <td>Oyuncu takma adı (nickname)</td>
+          <td>Genel skor tablosunda (leaderboard) görüntülenmek için, kullanıcının kendi isteğiyle girdiği isim</td>
+          <td>Google Firebase / Firestore (bulut)</td>
+        </tr>
+        <tr>
+          <td>Skor, oyun süresi, tarih</td>
+          <td>Genel skor tablosu sıralaması</td>
+          <td>Google Firebase / Firestore (bulut)</td>
+        </tr>
+        <tr>
+          <td>Oyun ilerlemesi (Relic Gem, meta-yükseltmeler, en yüksek skorlar)</td>
+          <td>Oyun ilerlemesinin cihazda saklanması</td>
+          <td>Cihaz üzerinde (yerel depolama / SharedPreferences)</td>
+        </tr>
+        <tr>
+          <td>Reklam tanımlayıcısı (Advertising ID)</td>
+          <td>Ödüllü reklamların (rewarded ads) gösterilmesi</td>
+          <td>Google AdMob (Google LLC)</td>
+        </tr>
+        <tr>
+          <td>Oynanış ve kullanım olayları (örn. seçilen sınıf, koşu uzunluğu, ulaşılan biome, koşu sonucu), uygulama/cihaz bilgisi, uygulama örneği tanımlayıcısı, yaklaşık konum (ülke/bölge, IP'den)</td>
+          <td>Oyunun nasıl oynandığını anlayıp dengeyi iyileştirmek ve sorunları gidermek (analitik)</td>
+          <td>Google Firebase Analytics (Google LLC)</td>
+        </tr>
+      </table>
+    </div>
+
+    <h2>2. Yerel (Cihaz İçi) Veriler</h2>
+    <p>
+      Oyun ilerlemeniz — toplam Relic Gem sayısı, satın alınan kalıcı yükseltmeler,
+      yerel en yüksek skor listeniz gibi bilgiler — yalnızca cihazınızda saklanır ve
+      bizimle veya üçüncü taraflarla paylaşılmaz. Oyunu silmeniz durumunda bu veriler
+      cihazınızdan silinir.
+    </p>
+
+    <h2>3. Genel Skor Tablosu (Leaderboard)</h2>
+    <p>
+      Oyunun genel skor tablosu özelliğini kullanmayı tercih ederseniz, girdiğiniz takma ad,
+      skorunuz, oyun süreniz ve tarih bilgisi Google Firebase Firestore üzerinde saklanır
+      ve diğer oyuncular tarafından görülebilir. Bu özellik isteğe bağlıdır;
+      <strong>lütfen takma ad olarak gerçek adınızı veya kişisel bilgi içeren bir isim kullanmayın.</strong>
+      Skor tablosu kayıtları, siz silme talebinde bulunana kadar veya depolama/operasyonel
+      nedenlerle tarafımızca kaldırılana kadar saklanır. Depolama, moderasyon veya hizmet
+      sürekliliği gibi nedenlerle skor tablosu verilerini değiştirme, sınırlandırma veya
+      silme hakkımız saklıdır. Ayrıca önceden bildirimde bulunmaksızın skor tablosu
+      özelliğini sonlandırma hakkımız saklıdır. Skor tablosu verilerinin kaybından
+      sorumlu tutulamayız.
+    </p>
+
+    <h2>4. Reklamlar (Google AdMob)</h2>
+    <p>
+      Oyun, ek ödül kazanmak (örneğin dükkan yenileme veya yeniden doğma hakkı) amacıyla
+      isteğe bağlı ödüllü reklamlar göstermek için <strong>Google AdMob</strong> hizmetini kullanır.
+      AdMob, reklamların kişiselleştirilmesi ve performans ölçümü için cihaz tanımlayıcıları
+      (Advertising ID) gibi verileri toplayabilir. Bu veri toplama, Google'ın kendi
+      gizlilik politikasına tabidir:
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a></li>
+      <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob ve Veri Kullanımı</a></li>
+    </ul>
+    <p>
+      Android Reklam Kimliğinizi sıfırlamak veya kişiselleştirilmiş reklamları devre dışı
+      bırakmak için cihazınızda <strong>Ayarlar → Google → Reklamlar</strong> yolunu izleyin.
+    </p>
+    <p>
+      iOS'ta uygulama, izleme izni isteyebilir (App Tracking Transparency). İzni reddederseniz
+      reklamları yine görürsünüz ancak bunlar kişiselleştirilmemiş olarak gösterilir.
+    </p>
+    <p>
+      Avrupa Ekonomik Alanı (AEA), Birleşik Krallık veya İsviçre'de bulunuyorsanız,
+      kişiselleştirilmiş reklam göstermeden önce Google'ın rıza yönetim platformu (UMP)
+      aracılığıyla onayınızı isteriz. Onayınızı istediğiniz zaman cihazınızın reklam
+      ayarlarından değiştirebilir veya geri çekebilirsiniz. Onay vermezseniz yine
+      kişiselleştirilmemiş reklamlar görürsünüz.
+    </p>
+
+    <h2>5. Analitik (Google Firebase Analytics)</h2>
+    <p>
+      Oyun, oyuncuların oyunla nasıl etkileşime girdiğini anlamak için
+      <strong>Google Firebase Analytics</strong> kullanır — örneğin hangi sınıfın seçildiği,
+      bir koşunun ne kadar sürdüğü, hangi biome'a ulaşıldığı ve koşunun nasıl bittiği. Bu,
+      oyun dengesini iyileştirmemize ve sorunları gidermemize yardımcı olur. Firebase Analytics;
+      anonim oynanış olaylarını (gerçek ad, e-posta veya iletişim bilgisi içermez), rastgele
+      üretilmiş bir uygulama örneği tanımlayıcısını ve mümkün olduğunda cihazın Reklam Kimliğini,
+      temel cihaz/uygulama bilgisini (cihaz modeli, işletim sistemi, uygulama sürümü, dil) ve
+      yaklaşık konumu (yalnızca ülke/bölge, IP adresinden türetilir) toplayabilir. Bu veriler
+      takma adlıdır ve sizi kişisel olarak tanımlamak için kullanılmaz. Google bu analitik
+      verileri otomatik olarak silinmeden önce sınırlı bir süre (varsayılan olarak en fazla
+      14 ay) saklar. Cihaz ayarlarınızdan Reklam Kimliğinizi sıfırlayarak/silerek ve
+      kişiselleştirilmiş reklamları kapatarak bu toplamayı sınırlayabilirsiniz.
+    </p>
+
+    <h2>6. Üçüncü Taraf Hizmetler</h2>
+    <p>Oyun aşağıdaki üçüncü taraf hizmetleri kullanır:</p>
+    <ul>
+      <li><strong>Google Firebase / Firestore</strong> — genel skor tablosu verilerinin saklanması</li>
+      <li><strong>Google Firebase Analytics</strong> — anonim oynanış/kullanım analizi</li>
+      <li><strong>Google AdMob</strong> — ödüllü reklamların gösterilmesi</li>
+    </ul>
+    <p>
+      Bu hizmetlerin kendi gizlilik politikaları geçerlidir ve verilerin işlenmesi
+      bu hizmet sağlayıcıların sorumluluğundadır.
+    </p>
+    <p>Kişisel verilerinizi hiçbir üçüncü tarafa satmıyoruz.</p>
+
+    <h2>7. Çocukların Gizliliği</h2>
+    <p>
+      Calculo, 13 yaş altı çocuklardan bilerek kişisel veri toplamaz. Oyun genel
+      fantastik temalı bir roguelike kart oyunudur ve gerçekçi şiddet, kumar veya
+      yetişkin içerik barındırmaz. 13 yaş altı bir çocuğun kişisel bilgi gönderdiğini
+      fark etmemiz durumunda, söz konusu veriyi derhal silme hakkımız saklıdır.
+    </p>
+
+    <h2>8. Verilerinizin Silinmesi</h2>
+    <p>
+      Cihazınızdaki yerel verileri silmek için oyunu cihazınızdan kaldırmanız yeterlidir.
+      Genel skor tablosuna gönderdiğiniz bir kaydın silinmesini talep etmek için
+      aşağıdaki iletişim adresinden bizimle iletişime geçebilirsiniz.
+    </p>
+
+    <h2>9. Haklarınız (AEA / Birleşik Krallık / Türkiye)</h2>
+    <p>
+      Avrupa Ekonomik Alanı (AEA) veya Birleşik Krallık'ta bulunuyorsanız; hakkınızda
+      tuttuğumuz kişisel verilere erişme, bunları düzeltme veya silme, işlenmesine itiraz
+      etme ya da kısıtlama ve veri taşınabilirliği haklarına sahipsiniz. Oyun hesap
+      gerektirmediğinden ve topladığımız analitik veriler takma adlı olduğundan, bu verileri
+      her zaman belirli bir kişiyle ilişkilendiremeyebiliriz. Haklarınızı kullanmak için
+      aşağıdaki e-posta adresinden bizimle iletişime geçin. Ayrıca yerel veri koruma
+      otoritenize şikâyette bulunma hakkınız da vardır.
+    </p>
+    <p>
+      <strong>Türkiye (KVKK):</strong> Türkiye'de bulunuyorsanız, 6698 sayılı Kişisel
+      Verilerin Korunması Kanunu (KVKK) kapsamında; kişisel verilerinizin işlenip işlenmediğini
+      öğrenme, işlenmişse bilgi ve bunlara erişim talep etme, düzeltilmesini veya silinmesini
+      isteme, işlenmesine itiraz etme ve bu işlemlerin verilerin aktarıldığı üçüncü taraflara
+      bildirilmesini isteme haklarına sahipsiniz. Bu haklarınızı kullanmak için aşağıdaki
+      e-posta adresinden bizimle iletişime geçebilirsiniz.
+    </p>
+    <p>
+      Başka bir bölgede yaşıyorsanız (örneğin California veya benzeri veri koruma yasalarına
+      sahip diğer yargı bölgeleri), kişisel verilerinizle ilgili benzer haklara sahip
+      olabilirsiniz. Kişisel bilgilerinizi bu yasalarda tanımlanan şekilde bağlamlar arası
+      davranışsal reklamcılık için satmıyor veya paylaşmıyoruz. Size tanınan hakları kullanmak
+      için aşağıdaki e-postadan bize ulaşabilirsiniz.
+    </p>
+
+    <h2>10. Veri Güvenliği</h2>
+    <p>
+      Uygulama ile sunucularımız (Firebase Firestore, Firebase Analytics, Google AdMob)
+      arasındaki tüm veri iletimi HTTPS/TLS şifrelemesi ile korunmaktadır. Cihaz üzerindeki
+      yerel veriler, Android'in standart SharedPreferences mekanizmasıyla saklanır. Verilerinizi
+      korumak için makul önlemler alsak da internet üzerinden hiçbir iletim yöntemi %100 güvenli
+      değildir. Mutlak güvenliği garanti edemeyiz; makul kontrolümüz dışında gerçekleşen
+      güvenlik ihlallerinden sorumlu tutulamayız.
+    </p>
+
+    <h2>11. Politika Değişiklikleri</h2>
+    <p>
+      Bu gizlilik politikası zaman zaman güncellenebilir. Önemli değişiklikler bu
+      sayfada yayınlanacaktır. Politikanın güncel halini düzenli olarak kontrol etmenizi
+      öneririz.
+    </p>
+
+    <h2>12. İletişim</h2>
+    <p>
+      Bu gizlilik politikası veya verilerinizle ilgili sorularınız için bizimle
+      şu adres üzerinden iletişime geçebilirsiniz:
+      <br><br>
+      <strong>E-posta:</strong> gamecalculo@gmail.com
+    </p>
+
+    <div class="footer">
+      © 2026 Calculo. Tüm hakları saklıdır.
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+function setLang(lang) {
+  document.body.className = 'lang-' + lang;
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+  document.documentElement.lang = lang;
+  try { localStorage.setItem('calculo_privacy_lang', lang); } catch (e) {}
+}
+(function() {
+  try {
+    var saved = localStorage.getItem('calculo_privacy_lang');
+    if (saved === 'tr' || saved === 'en') { setLang(saved); return; }
+  } catch (e) {}
+  var browserLang = (navigator.language || 'en').toLowerCase();
+  setLang(browserLang.startsWith('tr') ? 'tr' : 'en');
+})();
+</script>
+
+</body>
+</html>
